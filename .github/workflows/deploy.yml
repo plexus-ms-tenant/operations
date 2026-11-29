@@ -1,6 +1,6 @@
 name: deploy
 
-# Generated from plexus-ms/template-repo-operations: edit the template, never this file.
+# Generated from plexus-ms/tooling, templates/repo-operations: edit the template, never this file.
 # Mounts the deploy verb for the third-party apps under apps/ (PLX-App/SourceRepo, § 6 PLX-Delivery).
 
 on:
@@ -14,7 +14,7 @@ permissions:
 
 jobs:
   deploy-targets:
-    uses: plexus-ms/tooling/.github/workflows/_deploy-targets.yml@0.131.0
+    uses: plexus-ms/tooling/.github/workflows/_deploy-targets.yml@0.132.0
     with:
       strategy: ${{ vars.CI_STRATEGY || 'github' }}
 
@@ -26,7 +26,7 @@ jobs:
       fail-fast: false
       matrix:
         include: ${{ fromJSON(needs.deploy-targets.outputs.matrix) }}
-    uses: plexus-ms/tooling/.github/workflows/_deploy.yml@0.131.0
+    uses: plexus-ms/tooling/.github/workflows/_deploy.yml@0.132.0
     with:
       strategy: ${{ vars.CI_STRATEGY || 'github' }}
       app: ${{ matrix.app }}
