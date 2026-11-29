@@ -3,18 +3,6 @@
 collections:
   - name: https://github.com/plexus-ms/tooling.git#/ansible/host/
     type: git
-<<<<<<< current
-    version: 0.131.0
-  - name: https://github.com/plexus-ms/tooling.git#/ansible/platform/
-    type: git
-    version: 0.131.0
-  - name: https://github.com/plexus-ms/tooling.git#/ansible/infrastructure/
-    type: git
-    version: 0.131.0
-  - name: https://github.com/plexus-ms/tooling.git#/ansible/ci/
-    type: git
-    version: 0.131.0
-=======
     version: 0.132.0
   - name: https://github.com/plexus-ms/tooling.git#/ansible/platform/
     type: git
@@ -25,4 +13,3 @@ collections:
   - name: https://github.com/plexus-ms/tooling.git#/ansible/ci/
     type: git
     version: 0.132.0
->>>>>>> new render
