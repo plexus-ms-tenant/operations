@@ -1,6 +1,6 @@
 ---
 version: 0.133.0
-templates: [repo-operations]
+templates: [repo-operations, updates]
 ci_overlay: none
 ci_registry: ghcr
 ci_strategy: github
