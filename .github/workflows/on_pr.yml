@@ -16,8 +16,8 @@ concurrency:
 
 jobs:
   check:
-    uses: plexus-ms/tooling/.github/workflows/_check.yml@0.133.0
+    uses: plexus-ms/tooling/.github/workflows/_check.yml@0.134.1
     with:
       strategy: ${{ vars.CI_STRATEGY || 'github' }}
       size: small
-      tasks: verify
+      tasks: test

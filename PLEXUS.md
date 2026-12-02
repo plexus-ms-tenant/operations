@@ -1,5 +1,5 @@
 ---
-version: 0.133.0
+version: 0.134.1
 templates: [repo-operations, updates]
 ci_overlay: none
 ci_registry: ghcr
