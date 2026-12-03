@@ -2,7 +2,6 @@
 version: 0.136.0
 templates: [repo-operations, updates]
 ci_overlay: none
-ci_registry: ghcr
 ci_strategy: github
 github_org: plexus-ms-tenant
 infrastructure: false
