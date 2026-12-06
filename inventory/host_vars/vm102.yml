@@ -8,6 +8,7 @@ plexus_deploy_target: ssh://plexus@51.68.107.4:2102
 # group_vars/platform.yml.
 plexus_apps:
   - name: website
+    environment: production
     repo: plexus-ms-tenant/web
     host: plexus-ms.org
     loopback_port: 3000
