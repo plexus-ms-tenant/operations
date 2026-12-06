@@ -13,4 +13,4 @@ plexus_apps:
     host: plexus-ms.org
     loopback_port: 3000
     secrets:
-      REVALIDATE_TOKEN: op://plexus/website-revalidate/credential
+      REVALIDATE_TOKEN: op://plexus-ms-tenant-ci/website-revalidate/credential
