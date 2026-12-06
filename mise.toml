@@ -15,8 +15,8 @@ uv = "latest"
 ansible = { version = "latest", uvx = true }
 # The plx pins are written with each Plexus version, never by the update bot (§ 1 PLX-Updates);
 # allow_low_downloads only waives npm's young-package heuristics.
-"npm:@plexus-ms/cli" = { version = "0.137.0", allow_low_downloads = true }
-"npm:@plexus-ms/cli-ci" = { version = "0.137.0", allow_low_downloads = true }
+"npm:@plexus-ms/cli" = { version = "0.138.0", allow_low_downloads = true }
+"npm:@plexus-ms/cli-ci" = { version = "0.138.0", allow_low_downloads = true }
 
 [hooks]
 # hk is absent on a CI runner whose mise installs only the tools a job names.
@@ -34,7 +34,7 @@ usage = 'arg "[name]" hide=#true'
 run = 'echo "dev: nothing to start in an operations repo"'
 
 [tasks.build]
-description = "No-op: an operations repo produces no artifact; third-party apps pin published images"
+description = "No-op: an operations repo produces no artifact; its stacks pin published images"
 usage = 'arg "[name]" hide=#true'
 run = 'echo "build: nothing to build in an operations repo"'
 
