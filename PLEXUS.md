@@ -1,5 +1,5 @@
 ---
-version: 0.139.1
+version: 0.141.0
 templates: [repo-operations, updates]
 ci_overlay: none
 ci_strategy: github
@@ -8,7 +8,6 @@ infrastructure: false
 pr_reviewers: davidjalbers
 tenant: plexus
 update_max_age: 7
-housekeeping: false
 repo: ""
 environments: {}
 ---
